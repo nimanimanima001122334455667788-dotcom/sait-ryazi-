@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09152e">
+<title>آزمون ریاضی هفتم | فصل‌های ۱ تا ۵ | نیما دهقانی</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.teacher-credit {
+    display: block;
+    margin-top: 7px;
+    color: #f3c969;
+    font-weight: 700;
+    font-size: 11px;
+}
+</style>
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div><div class="ambient a3"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">∑</div>
+    <div>
+      <strong>آکادمی ریاضی</strong>
+      <small>آزمون هوشمند پایه هفتم</small>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span class="live-dot"></span>
+    <span>آزمون آنلاین</span>
+    <span class="top-separator">|</span>
+    <span>فصل ۱ تا ۵</span>
+  </div>
+</header>
+
+<main class="container">
+
+<section id="intro" class="panel intro-panel">
+  <div class="hero-orbit orbit-a"></div>
+  <div class="hero-orbit orbit-b"></div>
+
+  <div class="eyebrow">
+    <span class="spark">✦</span>
+    چالش دانایی · ریاضی هفتم
+  </div>
+
+  <h1>ذهنت را به <em>چالش</em> بکش!</h1>
+
+  <p class="intro-text">
+    ۱۰ پرسش منتخب از پنج فصل نخست ریاضی هفتم؛ ترکیبی از سؤال‌های مفهومی، محاسباتی و چالشی. آماده‌ای رکورد خودت را ثبت کنی؟
+  </p>
+
+  <div class="chapter-grid">
+    <div><b>۰۱</b><span>راهبردهای حل مسئله</span></div>
+    <div><b>۰۲</b><span>عددهای صحیح</span></div>
+    <div><b>۰۳</b><span>جبر و معادله</span></div>
+    <div><b>۰۴</b><span>هندسه و استدلال</span></div>
+    <div><b>۰۵</b><span>شمارنده‌ها و اعداد اول</span></div>
+  </div>
+
+  <div class="stats">
+    <div class="stat stat-cyan">
+      <span class="stat-icon">✎</span>
+      <b>۱۰</b>
+      <small>تعداد سؤال</small>
+    </div>
+    <div class="stat stat-gold">
+      <span class="stat-icon">★</span>
+      <b>۲۰</b>
+      <small>نمره کل</small>
+    </div>
+    <div class="stat stat-purple">
+      <span class="stat-icon">◷</span>
+      <b>۰۲:۰۰</b>
+      <small>زمان آزمون</small>
+    </div>
+  </div>
+
+  <div class="notice">
+    <span>ⓘ</span>
+    هر سؤال ۲ نمره دارد؛ ۳ سؤال این آزمون چالشی‌تر طراحی شده‌اند.
+  </div>
+
+  <button id="startBtn" class="primary-btn">
+    <span>شروع آزمون</span>
+    <b>←</b>
+  </button>
+
+  <div class="creator">
+    طراحی و اجرا <i>✦</i>
+    <strong>نیما دهقانی</strong>
+    <span class="teacher-credit">دبیر: جناب آقای اعلایی</span>
+  </div>
+</section>
+
+<section id="exam" class="hidden">
+  <div class="exam-toolbar panel">
+    <div class="exam-title">
+      <span class="mini-label">آزمون جامع ریاضی هفتم</span>
+      <strong id="progressText">سؤال ۱ از ۱۰</strong>
+    </div>
+    <div class="timer-wrap">
+      <span class="timer-caption">زمان باقی‌مانده</span>
+      <div class="timer" id="timer">۰۲:۰۰</div>
+    </div>
+  </div>
+
+  <div class="progress-shell">
+    <div class="progress-info">
+      <span>پیشرفت آزمون</span>
+      <span id="progressPercent">۱۰٪</span>
+    </div>
+    <div class="progress-track">
+      <div id="progressBar"></div>
+    </div>
+  </div>
+
+  <div class="panel question-panel">
+    <div class="question-meta">
+      <span id="questionNumber">پرسش ۰۱</span>
+      <span id="chapterTag">فصل اول</span>
+      <span id="difficultyTag" class="difficulty">معمولی</span>
+      <span class="point-tag">۲ نمره</span>
+    </div>
+
+    <h2 id="questionText"></h2>
+    <div id="options" class="options"></div>
+
+    <div class="question-actions">
+      <button id="prevBtn" class="secondary-btn">→ سؤال قبلی</button>
+      <button id="nextBtn" class="primary-btn">
+        سؤال بعدی <b>←</b>
+      </button>
+    </div>
+  </div>
+
+  <div class="exam-foot">
+    <span id="answeredText">۰ پاسخ از ۱۰ پاسخ داده شده</span>
+    <button id="submitBtn" class="submit-btn">
+      ثبت آزمون و مشاهده نتیجه
+    </button>
+  </div>
+</section>
+
+<section id="result" class="hidden">
+  <div class="panel result-panel">
+    <div class="result-kicker">✦ کارنامه نهایی آزمون ✦</div>
+    <h1>نتیجه تلاش تو</h1>
+
+    <div class="score-ring">
+      <div class="score-inner">
+        <strong id="score">۰</strong>
+        <span>از ۲۰ نمره</span>
+      </div>
+    </div>
+
+    <p id="resultMessage"></p>
+
+    <div class="result-summary">
+      <div class="summary-correct">
+        <b id="correctCount">۰</b>
+        <span>پاسخ درست</span>
+      </div>
+      <div class="summary-wrong">
+        <b id="wrongCount">۰</b>
+        <span>پاسخ نادرست</span>
+      </div>
+      <div class="summary-blank">
+        <b id="blankCount">۰</b>
+        <span>بدون پاسخ</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="review-heading">
+    <div>
+      <span class="eyebrow small-eye">مرور و یادگیری</span>
+      <h2>تحلیل پاسخ‌ها</h2>
+      <p>پاسخ صحیح و راه‌حل هر سؤال را بررسی کن.</p>
+    </div>
+  </div>
+
+  <div id="reviewList" class="review-list"></div>
+
+  <button id="restartBtn" class="primary-btn restart-btn">
+    ↻ شرکت دوباره در آزمون
+  </button>
+
+  <div class="creator bottom-creator">
+    سازنده: <strong>نیما دهقانی</strong>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <span>∑</span>
+  آزمون آنلاین ریاضی هفتم
+  <i>✦</i>
+  طراحی‌شده برای یادگیری بهتر
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
